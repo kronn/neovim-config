@@ -10,6 +10,12 @@ General settings are in [settings.lua](lua/kronn/settings.lua), key-mappings in
 [keymaps.lua](lua/kronn/keymaps.lua), and auto-commands (surprisingly) in
 [autocmds.lua](lua/kronn/autocmds.lua).
 
+## Installation
+
+```Nash
+git clone https://github.com/kronn/neovim-config.git ~/.config/nvim
+```
+
 ## Plugins
 
 Plugin Manager: Lazy: `folke/lazy.nvim`
